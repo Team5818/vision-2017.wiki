@@ -1,4 +1,4 @@
-The vision server and client use a simple protocol written for protobuf, stored [here](https://github.com/Team5818/vision-client-2017/blob/master/src/main/proto/packet.proto).
+The vision server and client use a simple protocol written for protobuf, stored [here](https://github.com/Team5818/vision-2017/blob/master/packet.proto).
 
 Basically, the server and client exchange `SimplePacket`s, which each contain an associated message.
 
